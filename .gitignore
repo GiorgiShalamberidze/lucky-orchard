@@ -1,0 +1,14 @@
+# Dependencies and build output (recreated by `npm install` / `npm run build`)
+node_modules/
+dist/
+
+# Player sessions and jackpot values saved by the server
+server/data/
+
+# Full-size AI image originals (the game uses the trimmed copies in public/art)
+art-src/
+
+# Local / OS files
+.DS_Store
+*.log
+.env*
